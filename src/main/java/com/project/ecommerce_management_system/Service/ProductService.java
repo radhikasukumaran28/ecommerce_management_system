@@ -36,7 +36,7 @@ public class ProductService {
     public List<ProductEntity> getProductById(int id) {
         Optional<ProductEntity> product = repo.findById(id);
         if (product.isPresent()) {
-            return product.get() ;
+            return product.getClass() ;
         }
         return null ;
     }
